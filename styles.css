@@ -1,0 +1,428 @@
+:root {
+  --bg: #f4f1ea;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: #fffdf8;
+  --line: rgba(33, 44, 62, 0.14);
+  --text: #132032;
+  --muted: #526175;
+  --accent: #173a63;
+  --accent-soft: #dfe8f2;
+  --shadow: 0 20px 50px rgba(12, 24, 40, 0.08);
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top right, rgba(23, 58, 99, 0.08), transparent 28%),
+    linear-gradient(180deg, #f7f4ed 0%, #efe9dd 100%);
+}
+
+a {
+  color: inherit;
+}
+
+.page-shell {
+  width: min(1160px, calc(100% - 40px));
+  margin: 32px auto 48px;
+}
+
+.site-header,
+.section-card,
+.content-section,
+.site-footer,
+.section-nav {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+}
+
+.site-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr);
+  gap: 32px;
+  padding: 34px;
+}
+
+.eyebrow,
+.section-kicker,
+.timeline-period,
+.card-tag,
+.contact-label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.brand-block h1 {
+  margin: 10px 0 12px;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.subtitle,
+.section-heading p,
+.hero-copy p,
+.profile-card p,
+.research-card p,
+.timeline-content p,
+.contact-note {
+  color: var(--muted);
+  line-height: 1.72;
+}
+
+.subtitle {
+  max-width: 36rem;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.header-actions {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.language-switch {
+  display: inline-flex;
+  align-self: flex-end;
+  padding: 6px;
+  gap: 6px;
+  background: rgba(19, 32, 50, 0.06);
+  border-radius: 999px;
+}
+
+.language-switch button {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+  transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.language-switch button[aria-pressed="true"] {
+  background: var(--text);
+  color: #fff;
+}
+
+.quick-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.button:hover,
+.language-switch button:hover,
+.section-nav a:hover,
+.contact-card:hover {
+  transform: translateY(-1px);
+}
+
+.button-primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.button-secondary {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.button-ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr);
+  gap: 28px;
+  padding: 34px;
+  margin-top: 22px;
+}
+
+.lead {
+  margin: 0 0 14px;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.hero-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-panel {
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--surface-strong);
+  border: 1px solid var(--line);
+}
+
+.hero-panel h2,
+.section-heading h2,
+.profile-card h3,
+.research-card h3,
+.timeline-content h3 {
+  margin: 0;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  letter-spacing: -0.03em;
+}
+
+.hero-panel h2,
+.section-heading h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  margin-bottom: 14px;
+}
+
+.fact-grid {
+  margin: 0;
+  display: grid;
+  gap: 18px;
+}
+
+.fact-grid dt {
+  margin-bottom: 6px;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.fact-grid dd {
+  margin: 0;
+  color: var(--text);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px;
+  margin: 22px 0;
+}
+
+.section-nav a {
+  padding: 10px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.content-section {
+  padding: 34px;
+  margin-bottom: 22px;
+}
+
+.section-heading {
+  max-width: 50rem;
+  margin-bottom: 22px;
+}
+
+.section-heading p {
+  margin: 10px 0 0;
+}
+
+.interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.interest-list span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(23, 58, 99, 0.07);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.card-grid,
+.profile-grid,
+.contact-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.card-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.research-card,
+.profile-card,
+.contact-card {
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--surface-strong);
+  border: 1px solid var(--line);
+}
+
+.research-card-featured {
+  background: linear-gradient(180deg, rgba(23, 58, 99, 0.96), rgba(23, 58, 99, 0.88));
+  color: #fff;
+}
+
+.research-card-featured p,
+.research-card-featured .card-tag {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.research-card h3,
+.profile-card h3,
+.timeline-content h3 {
+  font-size: 1.34rem;
+  margin-top: 10px;
+}
+
+.research-card p,
+.profile-card p,
+.timeline-content p {
+  margin-bottom: 0;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.timeline {
+  display: grid;
+  gap: 18px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 20px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.timeline-item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.timeline-content {
+  padding-left: 18px;
+  border-left: 2px solid rgba(23, 58, 99, 0.16);
+}
+
+.profile-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contact-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.contact-card {
+  text-decoration: none;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.contact-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.06rem;
+  word-break: break-word;
+}
+
+.contact-note {
+  margin: 18px 0 0;
+}
+
+.site-footer {
+  padding: 20px 24px;
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 980px) {
+  .site-header,
+  .hero,
+  .card-grid,
+  .profile-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .language-switch {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    width: min(100% - 20px, 1160px);
+    margin-top: 14px;
+    margin-bottom: 24px;
+  }
+
+  .site-header,
+  .hero,
+  .content-section {
+    padding: 22px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .timeline-content {
+    padding-left: 14px;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
