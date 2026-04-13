@@ -327,6 +327,10 @@ a {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.single-card-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .research-card,
 .profile-card,
 .contact-card {
@@ -402,10 +406,6 @@ a {
 
 .contact-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.contact-grid.contact-grid-wide {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .contact-card {
