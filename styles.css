@@ -94,6 +94,13 @@ a {
   font-size: 1rem;
 }
 
+.brand-note {
+  max-width: 34rem;
+  margin: 14px 0 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
 .header-actions {
   display: flex;
   flex-direction: column;
@@ -235,6 +242,16 @@ a {
   line-height: 1.5;
 }
 
+.fact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fact-links a {
+  text-decoration: none;
+}
+
 .section-nav {
   display: flex;
   flex-wrap: wrap;
@@ -265,6 +282,20 @@ a {
   margin: 10px 0 0;
 }
 
+.interest-blocks {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.interest-label {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
 .interest-list {
   display: flex;
   flex-wrap: wrap;
@@ -278,6 +309,11 @@ a {
   background: rgba(23, 58, 99, 0.07);
   color: var(--accent);
   font-weight: 600;
+}
+
+.interest-list-soft span {
+  background: rgba(19, 32, 50, 0.05);
+  color: var(--muted);
 }
 
 .card-grid,
@@ -323,6 +359,13 @@ a {
   margin-bottom: 0;
 }
 
+.meta-line {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
 .card-actions {
   display: flex;
   flex-wrap: wrap;
@@ -359,6 +402,10 @@ a {
 
 .contact-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.contact-grid.contact-grid-wide {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .contact-card {
